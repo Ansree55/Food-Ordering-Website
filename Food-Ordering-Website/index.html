@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thattu Food Ordering</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🍛 Thattu</div>
+    <button id="cartButton">🛒 Cart <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Delicious Food, Delivered Simply</h1>
+      <p>Choose your favourite food, add it to your cart and get your bill instantly.</p>
+    </section>
+
+    <div class="categories" id="categories"></div>
+    <section class="menu" id="menu"></section>
+  </main>
+
+  <aside class="cart" id="cartPanel">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button id="closeCart">✕</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="bill">
+      <div><span>Subtotal</span><span id="subtotal">₹0</span></div>
+      <div><span>Packing Charge</span><span id="packing">₹0</span></div>
+      <div><span>GST (5%)</span><span id="gst">₹0</span></div>
+      <hr>
+      <div class="total"><span>Total</span><span id="total">₹0</span></div>
+    </div>
+    <button class="order-btn" id="placeOrder">Place Order</button>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <div class="toast" id="toast"></div>
+  <footer>Thattu Food Ordering Website • Student Project</footer>
+  <script src="script.js"></script>
+</body>
+</html>
